@@ -1,0 +1,3 @@
+page_name,logical_key,by,locator_value,tag,action,usage_flags,nav_target_page,assert_type,assert_expected,remarks
+LandNewAppPage,LandNewAppPage_identity_text,xpath,//li[normalize-space()='Application Form'],li,assert,identity,,text_equals,Application Form,Page identity – confirms Land New Application page is loaded
+LandNewAppPage,LandNewAppPage_ApplicationType_Text,id,:r11:,select,click,business_input,LandNewAppSelectPopupPage,selected_value,,Application type dropdown – opens popup on selection

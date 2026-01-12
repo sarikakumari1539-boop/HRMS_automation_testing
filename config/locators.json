@@ -1,0 +1,179 @@
+{
+  "LoginPage": {
+    "LoginPage_username_input": {
+      "by": "id",
+      "value": "username"
+    },
+    "LoginPage_password_input": {
+      "by": "id",
+      "value": "password"
+    },
+    "LoginPage_sign_in_submit": {
+      "by": "xpath",
+      "value": "//button[normalize-space()='Sign In']"
+    }
+  },
+
+  "LandingPage": {
+    "LandingPage_Home_click": {
+      "by": "xpath",
+      "value": "//a[normalize-space()='Home']"
+    },
+    "LandingPage_fromDate_tel_text": {
+      "by": "id",
+      "value": "fromDate"
+    },
+    "LandingPage_toDate_tel_text": {
+      "by": "id",
+      "value": "toDate"
+    },
+    "LandingPage_applicationType_text": {
+      "by": "id",
+      "value": "applicationType"
+    },
+    "LandingPage_apply_submit": {
+      "by": "id",
+      "value": "apply"
+    },
+    "LandingPage_reset_submit": {
+      "by": "id",
+      "value": "reset"
+    },
+    "LandingPage_newApplication_submit": {
+      "by": "id",
+      "value": "newApplication"
+    },
+    "LandingPage_results_table": {
+      "by": "xpath",
+      "value": "//table[contains(., 'Application No.')]"
+    },
+    "LandingPage_results_next_page": {
+      "by": "xpath",
+      "value": "//button[normalize-space()='Next']"
+    }
+  },
+
+  "LandNewAppPage": {
+    "LandNewAppPage_identity_text": {
+      "by": "xpath",
+      "value": "//li[normalize-space()='Application Form']"
+    },
+    "LandNewAppPage_ApplicationType_Text": {
+      "by": "xpath",
+      "value": "//input[@role='combobox']"
+    }
+  },
+
+  "LandNewAppSelectPopupPage": {
+    "LandNewAppSelectPopupPage_identity_text": {
+      "by": "xpath",
+      "value": "//p[contains(normalize-space(),'Important Instructions for LIC Application')]"
+    },
+    "LandNewAppSelectPopupPage_Next_submit": {
+      "by": "id",
+      "value": "next"
+    }
+  },
+
+  "LICApplicationFormPage": {
+    "LICApplicationFormPage_companyName_input": {
+      "by": "id",
+      "value": "companyName"
+    },
+    "LICApplicationFormPage_companyAddress_input": {
+      "by": "id",
+      "value": "companyAddress"
+    },
+    "LICApplicationFormPage_contactPersonName_input": {
+      "by": "id",
+      "value": "personName"
+    },
+
+    "LICApplicationFormPage_contactNumber_input": {
+      "by": "xpath",
+      "value": "//input[@type='tel']"
+    },
+
+    "LICApplicationFormPage_emailAddress_input": {
+      "by": "id",
+      "value": "emailId"
+    },
+    "LICApplicationFormPage_panNo_input": {
+      "by": "id",
+      "value": "panNo"
+    },
+    "LICApplicationFormPage_policyType_input": {
+      "by": "id",
+      "value": "policyType"
+    },
+    "LICApplicationFormPage_policyNumber_input": {
+      "by": "id",
+      "value": "policyNo"
+    },
+    "LICApplicationFormPage_policyAmountPerUnit_input": {
+      "by": "id",
+      "value": "policyAmntPerUnit"
+    },
+    "LICApplicationFormPage_policyStartDate_input": {
+      "by": "id",
+      "value": "policyStartDate"
+    },
+    "LICApplicationFormPage_policyEndDate_input": {
+      "by": "id",
+      "value": "policyEndDate"
+    },
+
+    "LICApplicationFormPage_stampDutyRow0_amount_input": {
+      "by": "id",
+      "value": "rows[0].amount"
+    },
+    "LICApplicationFormPage_stampDutyRow1_amount_input": {
+      "by": "id",
+      "value": "rows[1].amount"
+    },
+    "LICApplicationFormPage_stampDutyRow2_amount_input": {
+      "by": "id",
+      "value": "rows[2].amount"
+    },
+
+    "LICApplicationFormPage_stampDutyOther_division_input": {
+      "by": "id",
+      "value": "rows[7].division"
+    },
+    "LICApplicationFormPage_stampDutyOther_amount_input": {
+      "by": "id",
+      "value": "rows[7].amount"
+    },
+
+    "LICApplicationFormPage_upload1_input": {
+      "by": "xpath",
+      "value": "(//label[@id='upload']//input[@type='file'])[1]"
+    },
+    "LICApplicationFormPage_upload2_input": {
+      "by": "xpath",
+      "value": "(//label[@id='upload']//input[@type='file'])[2]"
+    },
+
+    "LICApplicationFormPage_declaration_checkbox_input": {
+  "by": "xpath",
+  "value": "//label[contains(.,'We do hereby declare')]//span[contains(@class,'MuiCheckbox-root')]"
+
+},
+
+    "LICApplicationFormPage_submit_button": {
+      "by": "id",
+      "value": "submit"
+    },
+
+    "LICApplicationFormPage_confirm_popup_title": {
+      "by": "xpath",
+  "value": "//div[@role='dialog']//h5[normalize-space()='Confirm Submission']"
+},
+
+    "LICApplicationFormPage_confirm_yes_button": {
+      "by": "xpath",
+  "value": "//div[@role='dialog']//button[@id='confirm']"
+}
+
+  }
+}

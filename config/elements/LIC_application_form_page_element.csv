@@ -1,0 +1,31 @@
+page_name	logical_key	by	locator_value	tag	action	usage_flags	nav_target_page	assert_type	assert_expected	remarks
+LICApplicationFormPage	LICApplicationFormPage_companyName_input	id	companyName	input	input	business_input		field_value	Field accepts valid alphanumeric with allowed special chars	Accepts input without error
+LICApplicationFormPage	LICApplicationFormPage_companyAddress_input	id	companyAddress	input	input	business_input		field_value	Valid address accepted; invalid characters rejected	Handles allowed & disallowed characters
+LICApplicationFormPage	LICApplicationFormPage_contactPersonName_input	id	personName	input	input	business_input		field_value	Valid name accepted; digits/special chars rejected	Name validation rules applied
+LICApplicationFormPage	LICApplicationFormPage_contactNumber_input	id	:r1f:	input	input	business_input		field_value	Valid 10-digit number accepted	Handles numeric validation
+LICApplicationFormPage	LICApplicationFormPage_emailAddress_input	id	emailId	input	input	business_input		field_value	Valid email accepted; invalid rejected	Email validation applied
+LICApplicationFormPage	LICApplicationFormPage_panNo_input	id	panNo	input	input	business_input		field_value	Valid PAN accepted; invalid rejected	PAN format validation applied
+LICApplicationFormPage	LICApplicationFormPage_policyType_input	id	policyType	input	select	business_input		selected_value	Selected policy type should persist	Only valid dropdown options allowed
+LICApplicationFormPage	LICApplicationFormPage_policyNumber_input	id	policyNo	input	input	business_input		field_value	Valid number accepted	Numeric validation applied
+LICApplicationFormPage	LICApplicationFormPage_policyAmountPerUnit_input	id	policyAmntPerUnit	input	input	business_input		field_value	Valid amount accepted	Amount validation applied
+LICApplicationFormPage	LICApplicationFormPage_policyAmount_display	xpath	//label[normalize-space(.)='Policy Amount *']/following::div[1]	div	assert	business_assert		calculated_value	Policy Amount = No. of Policies × Amount per Unit	Auto-calculated display-only field
+LICApplicationFormPage	LICApplicationFormPage_policyStartDate_input	id	policyStartDate	input	input	business_input		field_value	Valid dd/mm/yyyy date accepted	Enter Policy Start Date
+LICApplicationFormPage	LICApplicationFormPage_policyStartDate_picker	xpath	//button[normalize-space(.) = 'Choose date']	button	click	business_input		ui_action	Date picker popup should open	Open Start Date Picker
+LICApplicationFormPage	LICApplicationFormPage_policyEndDate_input	id	policyEndDate	input	input	business_input		field_value	Valid dd/mm/yyyy date accepted	Enter Policy End Date
+LICApplicationFormPage	LICApplicationFormPage_policyEndDate_picker	xpath	//button[normalize-space(.) = 'Choose date']	button	click	business_input		ui_action	Date picker popup should open	Open End Date Picker
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow0_amount_input	id	rows[0].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow1_amount_input	id	rows[1].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow2_amount_input	id	rows[2].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow3_amount_input	id	rows[3].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow4_amount_input	id	rows[4].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow5_amount_input	id	rows[5].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyRow6_amount_input	id	rows[6].amount	input	input	business_input		field_value	Numeric input accepted	
+LICApplicationFormPage	LICApplicationFormPage_stampDutyOther_division_input	id	rows[7].division	input	input	business_input		field_value	Text input accepted	Division name validation applied
+LICApplicationFormPage	LICApplicationFormPage_stampDutyOther_amount_input	id	rows[7].amount	input	input	business_input		field_value	Numeric input accepted	Enter Other Division Amount
+LICApplicationFormPage	LICApplicationFormPage_totalpayable_inwords_display	css	td.MuiTableCell-root	td	assert	business_assert		calculated_value	Total stamp duty sum equals Policy Amount	Auto-reflect validation
+LICApplicationFormPage	LICApplicationFormPage_upload1_input	xpath	(//label[@id='upload']//input[@type='file'])[1]	input	file_upload	technical		attribute_not_empty	value	PDF upload input field (hidden file input)
+LICApplicationFormPage	LICApplicationFormPage_upload2_input	xpath	(//label[@id='upload']//input[@type='file'])[2]	input	file_upload	technical		attribute_not_empty	value	PDF upload input field (hidden file input)
+LICApplicationFormPage	LICApplicationFormPage_declaration_checkbox_input	xpath	//label[contains(@class,'MuiFormControlLabel-root')]//span[contains(@class,'MuiCheckbox-root')]	checkbox	click	business_input		state	checked	Material-UI checkbox
+LICApplicationFormPage	LICApplicationFormPage_submit_button	id	submit	button	click	business_input	ConfirmationPopupPage	navigation		Click Submit button to open confirmation popup
+LICApplicationFormPage	LICApplicationFormPage_confirm_popup_title	xpath	//h5[normalize-space()='Confirm Submission']	h5	assert	identity		text_equals	Confirm Submission	Confirmation popup title
+LICApplicationFormPage	LICApplicationFormPage_confirm_yes_button	id	confirm	button	click	business_input	SubmissionSuccessPage	navigation		Click YES to confirm final submission

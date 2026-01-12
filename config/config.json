@@ -1,0 +1,6 @@
+{
+  "demo_mode": true,
+  "demo_delay": 0.8,
+  "default_timeout": 50,
+  "login_url": "http://20.198.16.215:8006/login#/login"
+}

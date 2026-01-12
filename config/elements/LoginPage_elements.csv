@@ -1,0 +1,7 @@
+page_name,logical_key,by,locator_value,tag,action,usage_flags,nav_target_page,assert_type,assert_expected,remarks
+LoginPage,LoginPage_username_input,id,username,input,input,identity;business_input,,,Primary username field
+LoginPage,LoginPage_password_input,id,password,input,input,business_input,,,Password field
+LoginPage,LoginPage_sign_in_submit,css,button[type='submit'],button,submit,nav_next;business_click,LandingPage,,,Sign-in button
+LoginPage,LoginPage_rememberMe_select,css,input#remember,checkbox,select,business_input,,,Optional remember me checkbox
+LoginPage,LoginPage_forgotPassword_click,link_text,Forgot Password?,a,click,nav_next,ResetPasswordPage,,,Navigates to password reset
+LoginPage,LoginPage_errorBanner_assert,css,div.alert-error,div,assert,business_assert,text_contains,{{expected_error_message}},Displayed on invalid login

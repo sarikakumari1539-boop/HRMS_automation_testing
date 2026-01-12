@@ -1,0 +1,3 @@
+LandNewAppSelectPopupPage,LandNewAppSelectPopupPage_identity_text,xpath,//div[contains(text(),'Select Application')],div,assert,identity,,text_contains,Select Application,Popup identity – verifies popup is opened
+LandNewAppSelectPopupPage,LandNewAppSelectPopupPage_Next_submit,xpath,//button[normalize-space()='Next'],button,click,business_input,ApplicationFormPage,navigation,,Click Next button to proceed from popup,
+

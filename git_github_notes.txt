@@ -1,0 +1,185 @@
+========================================================
+GIT & GITHUB NOTES – HRMS AUTOMATION PROJECT
+========================================================
+
+PREREQUISITES:
+- Git installed on system
+- GitHub account already created
+- HRMS_automation_testing project exists
+- VS Code terminal (PowerShell)
+
+--------------------------------------------------------
+STEP 1: OPEN PROJECT FOLDER IN VS CODE
+--------------------------------------------------------
+1. Open VS Code
+2. File → Open Folder
+3. Select:
+   HRMS_automation_testing
+4. Open Terminal:
+   VS Code → Terminal → New Terminal
+
+
+--------------------------------------------------------
+STEP 2: INITIALIZE GIT REPOSITORY (LOCAL)
+--------------------------------------------------------
+Command (run inside project folder):
+git init
+
+After this:
+- A hidden .git folder is created
+- Project is now a Git repository
+
+
+--------------------------------------------------------
+STEP 3: CHECK GIT STATUS
+--------------------------------------------------------
+Command:
+git status
+
+This shows:
+- Untracked files
+- Modified files
+- Staged files
+
+
+--------------------------------------------------------
+STEP 4: CREATE .gitignore FILE (VERY IMPORTANT)
+--------------------------------------------------------
+Purpose:
+- To avoid pushing unnecessary files (like venv)
+
+Create file:
+.gitignore
+
+Paste below content:
+
+venv/
+__pycache__/
+.pytest_cache/
+reports/
+.env
+*.log
+
+Save the file.
+
+
+--------------------------------------------------------
+STEP 5: ADD FILES TO GIT STAGING AREA
+--------------------------------------------------------
+Command (add all files):
+git add .
+
+OR add specific file:
+git add requirements.txt
+
+
+--------------------------------------------------------
+STEP 6: COMMIT CHANGES
+--------------------------------------------------------
+Command:
+git commit -m "Initial HRMS automation framework setup"
+
+This creates first snapshot of project.
+
+
+--------------------------------------------------------
+STEP 7: CREATE REPOSITORY ON GITHUB (UI STEPS)
+--------------------------------------------------------
+1. Login to GitHub
+2. Click "+" → New repository
+3. Repository name:
+   HRMS_Automation_Testing
+4. Select:
+   Public or Private (your choice)
+5. DO NOT check:
+   - Add README
+   - Add .gitignore
+6. Click "Create repository"
+
+
+--------------------------------------------------------
+STEP 8: CONNECT LOCAL PROJECT TO GITHUB
+--------------------------------------------------------
+After creating repo, GitHub shows commands.
+
+Use these commands (example):
+
+git branch -M main
+
+git remote add origin https://github.com/<your-username>/HRMS_Automation_Testing.git
+
+(Replace <your-username> with your GitHub username)
+
+
+--------------------------------------------------------
+STEP 9: PUSH CODE TO GITHUB
+--------------------------------------------------------
+Command:
+git push -u origin main
+
+If asked:
+- Login to GitHub
+- Authorize Git
+
+After success:
+- Code appears on GitHub repository
+
+
+--------------------------------------------------------
+STEP 10: DAILY WORKFLOW (MOST IMPORTANT)
+--------------------------------------------------------
+Whenever you make changes:
+
+1. Check status:
+   git status
+
+2. Add changes:
+   git add .
+
+3. Commit changes:
+   git commit -m "Added BasePage"
+
+4. Push to GitHub:
+   git push
+
+
+--------------------------------------------------------
+STEP 11: CHECK CURRENT BRANCH
+--------------------------------------------------------
+Command:
+git branch
+
+Main branch should be:
+* main
+
+
+--------------------------------------------------------
+STEP 12: CHECK REMOTE URL
+--------------------------------------------------------
+Command:
+git remote -v
+
+Shows GitHub repository link.
+
+
+--------------------------------------------------------
+IMPORTANT RULES
+--------------------------------------------------------
+- Never push venv folder
+- Always check git status before commit
+- Write meaningful commit messages
+- One feature = one commit (best practice)
+- Push code only when code is stable
+
+--------------------------------------------------------
+COMMON BEGINNER MISTAKES
+--------------------------------------------------------
+- Forgetting git add
+- Forgetting git commit
+- Pushing venv by mistake
+- Working without checking branch
+- Writing unclear commit messages
+
+========================================================
+END OF GIT & GITHUB NOTES
+========================================================

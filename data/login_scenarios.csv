@@ -1,0 +1,3 @@
+﻿page_name,section,scenario_id,scenario_name,scenario_type,username,password,expected_success,expected_error_contains,remarks
+LoginPage,Credentials,SCN001,Valid login,happy,user,Admin@123,True,,Baseline happy path
+LoginPage,Credentials,SCN002,Invalid password,negative,user,WrongPass,False,invalid,Wrong password scenario

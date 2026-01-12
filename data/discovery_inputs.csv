@@ -1,0 +1,14 @@
+page_name,pom_class,scenario_id,scenario_description,test_id,test_description,data_name,data_value,is_active,remarks,,,,,
+LoginPage,LoginPage,SC01,Default successful login,T001,Basic valid login,username,user,true,Default login username,,,,,
+LoginPage,LoginPage,SC01,Default successful login,T001,Basic valid login,password,Admin@123,true,Default login password,,,,,
+LandingAppTypeSelectPage,LandingAppTypeSelectPage,SC10,Default filter on all apps,T010,Filter all apps in year,from_date,01/01/2025,true,Default from-date,,,,,
+LandingAppTypeSelectPage,LandingAppTypeSelectPage,SC10,Default filter on all apps,T010,Filter all apps in year,to_date,31/12/2025,true,Default to-date,,,,,
+LandingAppTypeSelectPage,LandingAppTypeSelectPage,SC10,Default filter on all apps,T010,Filter all apps in year,application_type,General Insurance,true,Default application type,,,,,
+LandingAppTypeSelectPage,LandingAppTypeSelectPage,SC10,Default successful login,T010,Basic valid login,username,user,true,Default login username,,,,,
+LandNewAppSelectPopupPage,LandNewAppSelectPopupPage,SC30,Select application popup flow,T030,Popup selection test,username,user,true,Login username,,,,,
+LandNewAppSelectPopupPage,LandNewAppSelectPopupPage,SC30,Select application popup flow,T030,Popup selection test,password,Admin@123,true,Login password,,,,,
+LandNewAppSelectPopupPage,LandNewAppSelectPopupPage,SC30,Select application popup flow,T030,Popup selection test,application_type,LIC Application,true,Select LIC from dropdown,,,,,
+
+LICApplicationFormPage,LICApplicationFormPage,SC40,LIC application form discovery,T040,Parse LIC application form,username,user,true,Login user
+LICApplicationFormPage,LICApplicationFormPage,SC40,LIC application form discovery,T040,Parse LIC application form,password,Admin@123,true,Login password
+LICApplicationFormPage,LICApplicationFormPage,SC40,LIC application form discovery,T040,Parse LIC application form,application_type,LIC Application,true,Select LIC

@@ -1,0 +1,6 @@
+Page Name,logical_key,by,locator_value,tag,action,usage_flags,nav_target_page,assert_type,assert_expected,remarks
+LandingPage,LandingPage_fromDate_tel_text,id,fromDate,input,input,identity;business_input,,field_value,Should accept valid from-date in dd/mm/yyyy.,"Add input validation, empty-state handling"
+LandingPage,LandingPage_toDate_tel_text,id,toDate,input,input,business_input,,field_value,Should accept valid to-date and should be ? fromDate,Add validation: date comparison
+LandingPage,LandingPage_applicationType_text,id,applicationType,select,input (dropdown),business_input,,selected_value,Dropdown must show selected application type,Update remark if options are dynamic
+LandingPage,LandingPage_apply_submit,id,apply,button,submit,business_input,page_load / table_load,,Should refresh data grid and show applications as per filters,
+LandingPage,LandingPage_new_application_submit,id,newApplication,button,click,business_assert,Consolidate Stamp Duty Dashboard Application Form,page_load,Should open New Application page (LIC dashboard),Check if error message placeholder {{expected_error_message}} is required

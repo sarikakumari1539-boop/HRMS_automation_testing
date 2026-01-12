@@ -1,0 +1,9 @@
+selenium
+pytest
+webdriver-manager
+allure-pytest
+python-dotenv
+configparser
+pandas
+beautifulsoup4
+lxml
